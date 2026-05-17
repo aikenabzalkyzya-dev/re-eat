@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "954621295908",
+    "project_id": "re-eat",
+    "storage_bucket": "re-eat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954621295908:android:80c2244953ed6a348487b1",
+        "android_client_info": {
+          "package_name": "com.example.re_eat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "954621295908-een2nl5sg72h30p69g8beg5hgfoig8m6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3PlmTogZ0WS2P4pBWm6vu2Nmz13DLRJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "954621295908-een2nl5sg72h30p69g8beg5hgfoig8m6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "954621295908-jtjqbt3no33fqnjg546oa0bnfpqk4bgd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.reEat"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
